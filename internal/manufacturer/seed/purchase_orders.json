@@ -1,0 +1,1593 @@
+[
+  {
+    "po_number": "PO-1001",
+    "manufacturer_order_number": "MFG-9001",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-05-20",
+    "source_updated_at": "2026-05-28T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-100",
+          "description": "product-1",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 1000,
+        "quantity_shipped": 0,
+        "quantity_remaining": 1000,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1001-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-10",
+            "estimated_delivery_date": "2026-06-14",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1001-A",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-200",
+          "description": "product-2",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 200,
+        "quantity_remaining": 300,
+        "line_status": "PARTIALLY_SHIPPED",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1001-2A",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-02",
+            "actual_shipment_date": "2026-06-02",
+            "estimated_delivery_date": "2026-06-06",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1001-B",
+            "shipment_status": "IN_TRANSIT"
+          },
+          {
+            "shipment_id": "SHP-1001-2B",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-12",
+            "estimated_delivery_date": "2026-06-16",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1001-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1002",
+    "manufacturer_order_number": "MFG-9002",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-05-22",
+    "source_updated_at": "2026-05-28T09:30:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 2000,
+        "quantity_shipped": 0,
+        "quantity_remaining": 2000,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1002-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-12",
+            "estimated_delivery_date": "2026-06-17",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1002-A",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1003",
+    "manufacturer_order_number": "MFG-9003",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-05-25",
+    "source_updated_at": "2026-05-28T10:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-400",
+          "description": "product-4",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 300,
+        "quantity_shipped": 100,
+        "quantity_remaining": 200,
+        "line_status": "PARTIALLY_SHIPPED",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1003-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-01",
+            "actual_shipment_date": "2026-06-01",
+            "estimated_delivery_date": "2026-06-05",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1003-A",
+            "shipment_status": "SHIPPED"
+          },
+          {
+            "shipment_id": "SHP-1003-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-08",
+            "estimated_delivery_date": "2026-06-12",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1003-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1004",
+    "manufacturer_order_number": "MFG-9004",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "CLOSED",
+    "order_date": "2026-04-10",
+    "source_updated_at": "2026-05-15T16:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 500,
+        "quantity_remaining": 0,
+        "line_status": "CLOSED",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1004-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-04-20",
+            "actual_shipment_date": "2026-04-20",
+            "estimated_delivery_date": "2026-04-25",
+            "actual_delivery_date": "2026-04-24",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1004-A",
+            "shipment_status": "DELIVERED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1006",
+    "manufacturer_order_number": "MFG-9006",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-05-26",
+    "source_updated_at": "2026-05-28T10:30:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-500",
+          "description": "product-5",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 800,
+        "quantity_shipped": 0,
+        "quantity_remaining": 800,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1006-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-08",
+            "estimated_delivery_date": "2026-06-12",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1006-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1006-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-20",
+            "estimated_delivery_date": "2026-06-24",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1006-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-600",
+          "description": "product-6",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 400,
+        "quantity_shipped": 0,
+        "quantity_remaining": 400,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1006-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-15",
+            "estimated_delivery_date": "2026-06-19",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1006-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 3,
+        "product": {
+          "product_number": "SKU-100",
+          "description": "product-1",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 250,
+        "quantity_shipped": 0,
+        "quantity_remaining": 250,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1006-4",
+            "line_item_number": 3,
+            "estimated_shipment_date": "2026-06-18",
+            "estimated_delivery_date": "2026-06-22",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1006-D",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1007",
+    "manufacturer_order_number": "MFG-9007",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-3",
+    "status": "OPEN",
+    "order_date": "2026-05-27",
+    "source_updated_at": "2026-05-28T11:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-700",
+          "description": "product-7",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 600,
+        "quantity_shipped": 0,
+        "quantity_remaining": 600,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1007-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-09",
+            "estimated_delivery_date": "2026-06-13",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1007-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1007-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-16",
+            "estimated_delivery_date": "2026-06-20",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1007-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1008",
+    "manufacturer_order_number": "MFG-9008",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-05-27",
+    "source_updated_at": "2026-05-28T11:30:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 700,
+        "quantity_shipped": 300,
+        "quantity_remaining": 400,
+        "line_status": "PARTIALLY_SHIPPED",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1008-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-01",
+            "actual_shipment_date": "2026-06-01",
+            "estimated_delivery_date": "2026-06-05",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1008-A",
+            "shipment_status": "IN_TRANSIT"
+          },
+          {
+            "shipment_id": "SHP-1008-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-11",
+            "estimated_delivery_date": "2026-06-15",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1008-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1009",
+    "manufacturer_order_number": "MFG-9009",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-05-28",
+    "source_updated_at": "2026-05-28T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-200",
+          "description": "product-2",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 300,
+        "quantity_shipped": 0,
+        "quantity_remaining": 300,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1009-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-01",
+            "estimated_delivery_date": "2026-06-05",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1009-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1009-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-09",
+            "estimated_delivery_date": "2026-06-13",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1009-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-400",
+          "description": "product-4",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 400,
+        "quantity_shipped": 0,
+        "quantity_remaining": 400,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1009-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-04",
+            "estimated_delivery_date": "2026-06-08",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1009-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1010",
+    "manufacturer_order_number": "MFG-9010",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-05-28",
+    "source_updated_at": "2026-05-28T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 400,
+        "quantity_shipped": 0,
+        "quantity_remaining": 400,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1010-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-02",
+            "estimated_delivery_date": "2026-06-06",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1010-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1010-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-10",
+            "estimated_delivery_date": "2026-06-14",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1010-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-800",
+          "description": "product-8",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 0,
+        "quantity_remaining": 500,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1010-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-05",
+            "estimated_delivery_date": "2026-06-09",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1010-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1011",
+    "manufacturer_order_number": "MFG-9011",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-3",
+    "status": "OPEN",
+    "order_date": "2026-05-28",
+    "source_updated_at": "2026-05-28T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-700",
+          "description": "product-7",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 0,
+        "quantity_remaining": 500,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1011-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-03",
+            "estimated_delivery_date": "2026-06-07",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1011-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1011-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-11",
+            "estimated_delivery_date": "2026-06-15",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1011-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-900",
+          "description": "product-9",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 600,
+        "quantity_shipped": 0,
+        "quantity_remaining": 600,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1011-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-06",
+            "estimated_delivery_date": "2026-06-10",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1011-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1012",
+    "manufacturer_order_number": "MFG-9012",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-05-29",
+    "source_updated_at": "2026-05-29T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-600",
+          "description": "product-6",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 600,
+        "quantity_shipped": 0,
+        "quantity_remaining": 600,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1012-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-04",
+            "estimated_delivery_date": "2026-06-08",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1012-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1012-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-12",
+            "estimated_delivery_date": "2026-06-16",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1012-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-100",
+          "description": "product-1",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 700,
+        "quantity_shipped": 0,
+        "quantity_remaining": 700,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1012-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-07",
+            "estimated_delivery_date": "2026-06-11",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1012-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1013",
+    "manufacturer_order_number": "MFG-9013",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-05-29",
+    "source_updated_at": "2026-05-29T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-800",
+          "description": "product-8",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 700,
+        "quantity_shipped": 0,
+        "quantity_remaining": 700,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1013-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-05",
+            "estimated_delivery_date": "2026-06-09",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1013-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1013-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-13",
+            "estimated_delivery_date": "2026-06-17",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1013-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 200,
+        "quantity_shipped": 0,
+        "quantity_remaining": 200,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1013-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-08",
+            "estimated_delivery_date": "2026-06-12",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1013-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1014",
+    "manufacturer_order_number": "MFG-9014",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-3",
+    "status": "OPEN",
+    "order_date": "2026-05-29",
+    "source_updated_at": "2026-05-29T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-700",
+          "description": "product-7",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 200,
+        "quantity_shipped": 0,
+        "quantity_remaining": 200,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1014-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-06",
+            "estimated_delivery_date": "2026-06-10",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1014-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1014-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-14",
+            "estimated_delivery_date": "2026-06-18",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1014-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-900",
+          "description": "product-9",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 300,
+        "quantity_shipped": 0,
+        "quantity_remaining": 300,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1014-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-09",
+            "estimated_delivery_date": "2026-06-13",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1014-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1015",
+    "manufacturer_order_number": "MFG-9015",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-05-30",
+    "source_updated_at": "2026-05-30T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-400",
+          "description": "product-4",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 300,
+        "quantity_shipped": 0,
+        "quantity_remaining": 300,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1015-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-07",
+            "estimated_delivery_date": "2026-06-11",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1015-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1015-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-15",
+            "estimated_delivery_date": "2026-06-19",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1015-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-500",
+          "description": "product-5",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 400,
+        "quantity_shipped": 0,
+        "quantity_remaining": 400,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1015-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-10",
+            "estimated_delivery_date": "2026-06-14",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1015-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1016",
+    "manufacturer_order_number": "MFG-9016",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-05-30",
+    "source_updated_at": "2026-05-30T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 400,
+        "quantity_shipped": 0,
+        "quantity_remaining": 400,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1016-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-08",
+            "estimated_delivery_date": "2026-06-12",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1016-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1016-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-16",
+            "estimated_delivery_date": "2026-06-20",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1016-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-800",
+          "description": "product-8",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 0,
+        "quantity_remaining": 500,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1016-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-11",
+            "estimated_delivery_date": "2026-06-15",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1016-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1017",
+    "manufacturer_order_number": "MFG-9017",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-3",
+    "status": "OPEN",
+    "order_date": "2026-05-30",
+    "source_updated_at": "2026-05-30T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-700",
+          "description": "product-7",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 0,
+        "quantity_remaining": 500,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1017-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-09",
+            "estimated_delivery_date": "2026-06-13",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1017-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1017-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-17",
+            "estimated_delivery_date": "2026-06-21",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1017-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-900",
+          "description": "product-9",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 600,
+        "quantity_shipped": 0,
+        "quantity_remaining": 600,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1017-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-12",
+            "estimated_delivery_date": "2026-06-16",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1017-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1018",
+    "manufacturer_order_number": "MFG-9018",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-05-31",
+    "source_updated_at": "2026-05-31T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-100",
+          "description": "product-1",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 600,
+        "quantity_shipped": 0,
+        "quantity_remaining": 600,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1018-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-10",
+            "estimated_delivery_date": "2026-06-14",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1018-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1018-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-18",
+            "estimated_delivery_date": "2026-06-22",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1018-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-200",
+          "description": "product-2",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 700,
+        "quantity_shipped": 0,
+        "quantity_remaining": 700,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1018-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-13",
+            "estimated_delivery_date": "2026-06-17",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1018-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1019",
+    "manufacturer_order_number": "MFG-9019",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-05-31",
+    "source_updated_at": "2026-05-31T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-800",
+          "description": "product-8",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 700,
+        "quantity_shipped": 0,
+        "quantity_remaining": 700,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1019-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-11",
+            "estimated_delivery_date": "2026-06-15",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1019-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1019-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-19",
+            "estimated_delivery_date": "2026-06-23",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1019-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 200,
+        "quantity_shipped": 0,
+        "quantity_remaining": 200,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1019-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-14",
+            "estimated_delivery_date": "2026-06-18",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1019-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1020",
+    "manufacturer_order_number": "MFG-9020",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-3",
+    "status": "OPEN",
+    "order_date": "2026-05-31",
+    "source_updated_at": "2026-05-31T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-700",
+          "description": "product-7",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 200,
+        "quantity_shipped": 0,
+        "quantity_remaining": 200,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1020-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-12",
+            "estimated_delivery_date": "2026-06-16",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1020-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1020-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-20",
+            "estimated_delivery_date": "2026-06-24",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1020-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-900",
+          "description": "product-9",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 300,
+        "quantity_shipped": 0,
+        "quantity_remaining": 300,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1020-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-15",
+            "estimated_delivery_date": "2026-06-19",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1020-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1021",
+    "manufacturer_order_number": "MFG-9021",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-06-01",
+    "source_updated_at": "2026-06-01T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-500",
+          "description": "product-5",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 300,
+        "quantity_shipped": 0,
+        "quantity_remaining": 300,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1021-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-13",
+            "estimated_delivery_date": "2026-06-17",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1021-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1021-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-21",
+            "estimated_delivery_date": "2026-06-25",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1021-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-600",
+          "description": "product-6",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 400,
+        "quantity_shipped": 0,
+        "quantity_remaining": 400,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1021-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-16",
+            "estimated_delivery_date": "2026-06-20",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1021-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1022",
+    "manufacturer_order_number": "MFG-9022",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-06-01",
+    "source_updated_at": "2026-06-01T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 400,
+        "quantity_shipped": 0,
+        "quantity_remaining": 400,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1022-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-14",
+            "estimated_delivery_date": "2026-06-18",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1022-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1022-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-22",
+            "estimated_delivery_date": "2026-06-26",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1022-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-800",
+          "description": "product-8",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 0,
+        "quantity_remaining": 500,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1022-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-17",
+            "estimated_delivery_date": "2026-06-21",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1022-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1023",
+    "manufacturer_order_number": "MFG-9023",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-3",
+    "status": "OPEN",
+    "order_date": "2026-06-01",
+    "source_updated_at": "2026-06-01T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-700",
+          "description": "product-7",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 500,
+        "quantity_shipped": 0,
+        "quantity_remaining": 500,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1023-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-15",
+            "estimated_delivery_date": "2026-06-19",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1023-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1023-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-23",
+            "estimated_delivery_date": "2026-06-27",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1023-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-900",
+          "description": "product-9",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 600,
+        "quantity_shipped": 0,
+        "quantity_remaining": 600,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1023-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-18",
+            "estimated_delivery_date": "2026-06-22",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1023-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1024",
+    "manufacturer_order_number": "MFG-9024",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-1",
+    "status": "OPEN",
+    "order_date": "2026-06-02",
+    "source_updated_at": "2026-06-02T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-200",
+          "description": "product-2",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 600,
+        "quantity_shipped": 0,
+        "quantity_remaining": 600,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1024-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-16",
+            "estimated_delivery_date": "2026-06-20",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1024-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1024-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-24",
+            "estimated_delivery_date": "2026-06-28",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1024-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-400",
+          "description": "product-4",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-1"
+        },
+        "quantity_ordered": 700,
+        "quantity_shipped": 0,
+        "quantity_remaining": 700,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1024-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-19",
+            "estimated_delivery_date": "2026-06-23",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1024-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1025",
+    "manufacturer_order_number": "MFG-9025",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-2",
+    "status": "OPEN",
+    "order_date": "2026-06-02",
+    "source_updated_at": "2026-06-02T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-800",
+          "description": "product-8",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 700,
+        "quantity_shipped": 0,
+        "quantity_remaining": 700,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1025-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-17",
+            "estimated_delivery_date": "2026-06-21",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1025-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1025-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-25",
+            "estimated_delivery_date": "2026-06-29",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1025-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-300",
+          "description": "product-3",
+          "category": "category-2",
+          "manufacturer_name": "manufacturer-2"
+        },
+        "quantity_ordered": 200,
+        "quantity_shipped": 0,
+        "quantity_remaining": 200,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1025-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-20",
+            "estimated_delivery_date": "2026-06-24",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1025-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "po_number": "PO-1026",
+    "manufacturer_order_number": "MFG-9026",
+    "distributor_name": "distributor-1",
+    "manufacturer_name": "manufacturer-3",
+    "status": "OPEN",
+    "order_date": "2026-06-02",
+    "source_updated_at": "2026-06-02T09:00:00Z",
+    "line_items": [
+      {
+        "line_item_number": 1,
+        "product": {
+          "product_number": "SKU-700",
+          "description": "product-7",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 200,
+        "quantity_shipped": 0,
+        "quantity_remaining": 200,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1026-1",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-18",
+            "estimated_delivery_date": "2026-06-22",
+            "carrier": "carrier-1",
+            "tracking_number": "TRK-1026-A",
+            "shipment_status": "PLANNED"
+          },
+          {
+            "shipment_id": "SHP-1026-2",
+            "line_item_number": 1,
+            "estimated_shipment_date": "2026-06-26",
+            "estimated_delivery_date": "2026-06-30",
+            "carrier": "carrier-2",
+            "tracking_number": "TRK-1026-B",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      },
+      {
+        "line_item_number": 2,
+        "product": {
+          "product_number": "SKU-900",
+          "description": "product-9",
+          "category": "category-1",
+          "manufacturer_name": "manufacturer-3"
+        },
+        "quantity_ordered": 300,
+        "quantity_shipped": 0,
+        "quantity_remaining": 300,
+        "line_status": "OPEN",
+        "shipments": [
+          {
+            "shipment_id": "SHP-1026-3",
+            "line_item_number": 2,
+            "estimated_shipment_date": "2026-06-21",
+            "estimated_delivery_date": "2026-06-25",
+            "carrier": "carrier-3",
+            "tracking_number": "TRK-1026-C",
+            "shipment_status": "PLANNED"
+          }
+        ]
+      }
+    ]
+  }
+]
