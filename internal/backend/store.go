@@ -186,7 +186,7 @@ func upsertPurchaseOrder(ctx context.Context, tx *sql.Tx, po contracts.Manufactu
 			return err
 		}
 		for _, shp := range item.Shipments {
-			if err := upsertShipment(ctx, tx, lineID, shp, sourceUpdatedAt); err != nil {
+			if err := upsertShipment(ctx, tx, lineID, shp); err != nil {
 				return err
 			}
 		}
@@ -238,13 +238,13 @@ func upsertLineItem(ctx context.Context, tx *sql.Tx, poNumber string, item contr
 	return id, nil
 }
 
-func upsertShipment(ctx context.Context, tx *sql.Tx, lineID uint64, shp contracts.Shipment, sourceUpdatedAt time.Time) error {
+func upsertShipment(ctx context.Context, tx *sql.Tx, lineID uint64, shp contracts.Shipment) error {
 	_, err := tx.ExecContext(ctx,
 		`INSERT INTO shipments
 		   (shipment_id, line_item_id, estimated_shipment_date, actual_shipment_date,
 		    estimated_delivery_date, actual_delivery_date, carrier, tracking_number,
-		    shipment_status, source_updated_at)
-		 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?) AS new
+		    shipment_status)
+		 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) AS new
 		 ON DUPLICATE KEY UPDATE
 		   line_item_id = new.line_item_id,
 		   estimated_shipment_date = new.estimated_shipment_date,
@@ -253,11 +253,10 @@ func upsertShipment(ctx context.Context, tx *sql.Tx, lineID uint64, shp contract
 		   actual_delivery_date = new.actual_delivery_date,
 		   carrier = new.carrier,
 		   tracking_number = new.tracking_number,
-		   shipment_status = new.shipment_status,
-		   source_updated_at = new.source_updated_at`,
+		   shipment_status = new.shipment_status`,
 		shp.ShipmentID, lineID, shp.EstimatedShipmentDate.String(), optionalDate(shp.ActualShipmentDate),
 		shp.EstimatedDeliveryDate.String(), optionalDate(shp.ActualDeliveryDate),
-		nullString(shp.Carrier), nullString(shp.TrackingNumber), string(shp.ShipmentStatus), sourceUpdatedAt,
+		nullString(shp.Carrier), nullString(shp.TrackingNumber), string(shp.ShipmentStatus),
 	)
 	if err != nil {
 		return fmt.Errorf("upsert shipment %s: %w", shp.ShipmentID, err)

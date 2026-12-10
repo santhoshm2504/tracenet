@@ -8,8 +8,7 @@ CREATE TABLE IF NOT EXISTS purchase_orders (
     source_updated_at DATETIME(3) NOT NULL,
     created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
     updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
-    PRIMARY KEY (po_number),
-    KEY idx_po_status_source_updated (status, source_updated_at)
+    PRIMARY KEY (po_number)
 );
 
 CREATE TABLE IF NOT EXISTS products (
@@ -19,8 +18,7 @@ CREATE TABLE IF NOT EXISTS products (
     manufacturer_name VARCHAR(255) NOT NULL,
     created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
     updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
-    PRIMARY KEY (product_number),
-    KEY idx_products_manufacturer (manufacturer_name)
+    PRIMARY KEY (product_number)
 );
 
 CREATE TABLE IF NOT EXISTS po_line_items (
@@ -36,7 +34,6 @@ CREATE TABLE IF NOT EXISTS po_line_items (
     updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
     PRIMARY KEY (id),
     UNIQUE KEY uq_po_line_item (po_number, line_item_number),
-    KEY idx_line_items_product (product_number),
     CONSTRAINT chk_line_item_qty CHECK (quantity_shipped <= quantity_ordered),
     CONSTRAINT fk_line_items_po FOREIGN KEY (po_number)
         REFERENCES purchase_orders (po_number) ON DELETE CASCADE,
@@ -54,12 +51,9 @@ CREATE TABLE IF NOT EXISTS shipments (
     carrier VARCHAR(128) NULL,
     tracking_number VARCHAR(128) NULL,
     shipment_status ENUM('PLANNED', 'IN_TRANSIT', 'SHIPPED', 'DELIVERED', 'DELAYED', 'CANCELLED') NOT NULL DEFAULT 'PLANNED',
-    source_updated_at DATETIME(3) NOT NULL,
     created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
     updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
     PRIMARY KEY (shipment_id),
-    KEY idx_shipments_line_item (line_item_id),
-    KEY idx_shipments_tracking (tracking_number),
     CONSTRAINT fk_shipments_line_item FOREIGN KEY (line_item_id)
         REFERENCES po_line_items (id) ON DELETE CASCADE
 );
@@ -77,8 +71,6 @@ CREATE TABLE IF NOT EXISTS shipment_date_changes (
     PRIMARY KEY (id),
     UNIQUE KEY uq_change_correlation_shipment (correlation_id, shipment_id),
     KEY idx_changes_shipment_detected (shipment_id, detected_at),
-    KEY idx_changes_detected_at (detected_at),
-    KEY idx_changes_writeback_status (write_back_status),
     CONSTRAINT fk_changes_shipment FOREIGN KEY (shipment_id)
         REFERENCES shipments (shipment_id) ON DELETE CASCADE
 );
@@ -87,6 +79,5 @@ CREATE TABLE IF NOT EXISTS processed_events (
     event_id VARCHAR(64) NOT NULL,
     po_number VARCHAR(64) NOT NULL,
     processed_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-    PRIMARY KEY (event_id),
-    KEY idx_processed_events_po (po_number)
+    PRIMARY KEY (event_id)
 );
