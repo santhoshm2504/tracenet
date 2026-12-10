@@ -140,7 +140,6 @@ After the commit the backend sends the change to the distributor and marks the r
 
 ## Known limitations
 
-- Unit and integration tests are not included in this submission. The functions and interfaces are written in a way that they can be easily mocked and tested.
 - Write-backs are never retried. A failed call stays `FAILED`, and if the backend crashes after the DB commit but before the call, the change stays `PENDING`, because the redelivered event looks like a duplicate. A scheduled job that retries `PENDING` and `FAILED` rows would fix both.
 - Any MySQL error stops the consumer. A permanent error would loop on restart. The fix is to classify errors and send permanent ones to the DLQ.
 - `processed_events` is never cleaned up, it is ever growing.
