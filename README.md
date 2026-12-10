@@ -5,15 +5,17 @@ A distributor has purchase orders. For each open one, the poller asks the manufa
 ## How it fits together
 
 ```text
-distributor <---- poller ----> manufacturer
-     ^               |
-     |               v
-     |             Kafka (received topic, dlq topic)
-     |               |
-     +-- write-back -- backend <--> MySQL
-                       ^
-                       |
-                       UI
+distributor <-------------- poller --------------> manufacturer
+     ^                        |
+     |                        | publish events
+     |                        v
+     |                      Kafka (received topic, dlq topic)
+     |                        | consume
+     |                        v
+     +-- write-back ------ backend <------> MySQL
+                              ^
+                              | HTTP /api
+                              UI
 ```
 
 ## Service responsibilities
@@ -100,7 +102,7 @@ To replay from the start, run `docker compose down -v` and then `docker compose 
 - **Topics**: `Tracenet.manufacturer.purchase-order.received` and `Tracenet.manufacturer.purchase-order.dlq`, 3 partitions each, replication factor 3, `min.insync.replicas=2`.
 - **Key**: `po_number`, so all updates for one PO go to the same partition and stay in order. The producer uses the hash balancer.
 - **Producing**: `RequiredAcks` is all, so a write is acknowledged only once at least 2 replicas have it. If the write fails, the poller counts that PO as `failed` in the poll result and carries on with the next one. Nothing is dropped silently.
-- **Broker failure**: with one broker down, everything keeps working. With two down, publishing stops (as we have `min.insync.replicas=2`). Every publish fails with `Not Enough Replicas` and returns `published: 0, failed: 3`. The next poll tries again once a broker is back.
+- **Broker failure**: with one broker down, everything keeps working. With two down, publishing stops (as we have `min.insync.replicas=2`). Every publish fails with `Not Enough Replicas` after about 7 seconds of retries, so a poll of the 24 open POs takes roughly three minutes and returns `published: 0, failed: 24`. The next poll tries again once a broker is back.
 - **Consuming**: auto-commit is off. An offset is committed only after the event is fully processed, so delivery is at-least-once.
 - **Idempotency**: every event has an `event_id`. The backend inserts it into `processed_events` in the same transaction that updates the data, so a redelivered event is ignored. `shipment_date_changes` also has a unique key on `(correlation_id, shipment_id)`. So this ensures one time delivery and no double processing.
 - **Bad messages**: invalid JSON or a failed validation (for example no `po_number`) goes to the DLQ topic with the original topic, partition, offset, error and raw payload. The offset is then committed so the partition isn't blocked.

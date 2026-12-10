@@ -159,6 +159,11 @@ services:
       KAFKA_BROKERS: kafka-1:29092,kafka-2:29092,kafka-3:29092
     ports:
       - "8083:8083"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8083/health"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
     depends_on:
       distributor:
         condition: service_healthy
@@ -183,6 +188,11 @@ services:
       CORS_ORIGIN: http://localhost:5173
     ports:
       - "8080:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/api/health"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
     depends_on:
       mysql:
         condition: service_healthy
@@ -201,7 +211,8 @@ services:
     ports:
       - "5173:80"
     depends_on:
-      - backend
+      backend:
+        condition: service_healthy
 
 volumes:
   mysql_data:
