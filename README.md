@@ -85,9 +85,9 @@ Seed data, 28 POs at the distributor:
 | PO-1025, PO-1026 | same | Only the delivery date moves (6th and 8th lookup), so nothing is detected |
 | PO-1027, PO-1028 | FULFILLED, CANCELLED | Never fetched, the poller skips them |
 
-The poller does one lookup per open PO per cycle, so the lookup number is the number of polls so far. In Docker it polls every 30 seconds, so changes show up over about five minutes. Click **Poll Now** to move faster. A poll reports `published 24, skipped 4`.
+The poller does one lookup per open PO per cycle, so the lookup number is the number of polls so far. In Docker it polls every 10 seconds, so the changes show up over about two minutes, and the UI shows the interval next to the Poll Now button. Click **Poll Now** to move faster. A poll reports `published 24, skipped 4`.
 
-1. Start it. The poller does the first lookup on startup and then polls every 30 seconds.
+1. Start it. The poller does the first lookup on startup and then polls every 10 seconds.
 2. Click **Poll Now** once. PO-1006 shows "2 changed" and PO-1008 turns CLOSED. Click PO-1006 to see both old and new dates with a COMPLETED write-back each.
 3. Keep polling. PO-1001 changes at the 3rd poll, PO-1003 closes at the 4th, and the PO-1009 onwards scenarios follow up to the 10th.
 4. `curl localhost:8081/write-backs` shows what the distributor received. Kafka UI shows the events and consumer lag.

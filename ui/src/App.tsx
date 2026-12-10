@@ -5,6 +5,7 @@ import { PurchaseOrderTable } from "./components/PurchaseOrderTable";
 import type { PurchaseOrderDetail as Detail, PurchaseOrderSummary } from "./types";
 
 const refreshIntervalMs = 5000;
+const pollInterval: string | undefined = import.meta.env.VITE_POLL_INTERVAL || undefined;
 
 function messageOf(err: unknown): string {
   return err instanceof Error ? err.message : String(err);
@@ -60,6 +61,7 @@ export default function App() {
     <main>
       <header className="toolbar">
         <h1>Tracenet</h1>
+        {pollInterval ? <span className="poll-message">Auto-polls every {pollInterval}</span> : null}
         <button onClick={() => void pollNow()} disabled={polling}>
           {polling ? "Polling..." : "Poll Now"}
         </button>

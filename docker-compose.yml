@@ -1,3 +1,5 @@
+x-poll-interval: &poll-interval 10s
+
 x-kafka-env: &kafka-env
   KAFKA_PROCESS_ROLES: broker,controller
   KAFKA_LISTENERS: PLAINTEXT://:29092,CONTROLLER://:9093,PLAINTEXT_HOST://:9092
@@ -153,7 +155,7 @@ services:
     container_name: tracenet-poller
     environment:
       POLLER_ADDR: ":8083"
-      POLL_INTERVAL: 30s
+      POLL_INTERVAL: *poll-interval
       DISTRIBUTOR_URL: http://distributor:8081
       MANUFACTURER_URL: http://manufacturer:8082
       KAFKA_BROKERS: kafka-1:29092,kafka-2:29092,kafka-3:29092
@@ -207,6 +209,7 @@ services:
       context: ./ui
       args:
         VITE_API_URL: http://localhost:8080
+        VITE_POLL_INTERVAL: *poll-interval
     container_name: tracenet-ui
     ports:
       - "5173:80"
